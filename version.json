@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "version": "1.0.24",
+  "version": "1.0.25",
   "force_update": true,
   "min_supported_version": "0.0.0",
   "release_notes": [
+    "修复启动弹黑框：GUI 不再弹出黑色控制台窗口",
     "核心提速：订单筛选与解析迁入 Rust 内核，判断更快更稳（界面与功能完全不变）",
     "更新更稳：版本比较、清单校验、下载完整性校验迁入 Rust 内核，升级链路更可靠",
     "质量加固：全量 890 项自动化测试通过，Rust 单元测试 17 项通过"
   ],
-  "installer_url": "https://github.com/ggyx419-maker/WuhusihaiGrab-Updates/releases/download/v1.0.24/WuhusihaiGrab-Setup-v1.0.24.exe",
-  "installer_size": 187177840,
-  "installer_sha256": "549fce84afba89b4167b7fabf184e47bfdf1577c31a39536ada0fb0b3a40b4c0"
+  "installer_url": "https://github.com/ggyx419-maker/WuhusihaiGrab-Updates/releases/download/v1.0.25/WuhusihaiGrab-Setup-v1.0.25.exe",
+  "installer_size": 187193892,
+  "installer_sha256": "9ff61f966587a90a85f91e39917b568d6e1e0e9fff80c8e542a89c418208534b"
 }
